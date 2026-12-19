@@ -1,4 +1,5 @@
 {
+  "funding": "https://github.com/sponsors/GetOutOfThatGarden",
   "name": "unit-testing-with-jest-practice-repo",
   "version": "1.0.0",
   "description": "Practicing how to do unit testing with Jest library",
